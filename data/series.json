@@ -61,7 +61,7 @@
     "type": "tv",
     "use_tmdb_poster": true,
     "use_tmdb_synopsis": true,
-    "rating": 8.542,
+    "rating": 8.5,
     "vote_count": 95,
     "episodes": 211,
     "seasons": 1,
@@ -132,11 +132,11 @@
     ],
     "last_episode": {
       "air_date": "2026-11-21",
-      "episode_number": 49
+      "episode_number": 50
     },
     "next_episode": {
-      "air_date": "2026-11-28",
-      "episode_number": 50
+      "air_date": "2026-12-05",
+      "episode_number": 51
     }
   },
   "blades-guardians": {
@@ -278,8 +278,8 @@
     "type": "tv",
     "use_tmdb_poster": true,
     "use_tmdb_synopsis": true,
-    "rating": 8.63,
-    "vote_count": 50,
+    "rating": 8.618,
+    "vote_count": 51,
     "episodes": 260,
     "seasons": 1,
     "status": "Returning Series",
