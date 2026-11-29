@@ -76,12 +76,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-11-21",
-      "episode_number": 201
-    },
-    "next_episode": {
       "air_date": "2026-11-28",
       "episode_number": 202
+    },
+    "next_episode": {
+      "air_date": "2026-12-05",
+      "episode_number": 203
     }
   },
   "slay-the-gods": {
@@ -185,12 +185,12 @@
       "Drama"
     ],
     "last_episode": {
-      "air_date": "2026-11-21",
-      "episode_number": 21
-    },
-    "next_episode": {
       "air_date": "2026-11-28",
       "episode_number": 22
+    },
+    "next_episode": {
+      "air_date": "2026-12-05",
+      "episode_number": 23
     }
   },
   "sword-of-coming": {
