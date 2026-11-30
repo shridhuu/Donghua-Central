@@ -48,12 +48,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-11-22",
-      "episode_number": 168
-    },
-    "next_episode": {
       "air_date": "2026-11-29",
       "episode_number": 169
+    },
+    "next_episode": {
+      "air_date": "2026-12-06",
+      "episode_number": 170
     }
   },
   "mortal-journey": {
