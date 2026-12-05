@@ -265,12 +265,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-11-27",
-      "episode_number": 105
-    },
-    "next_episode": {
       "air_date": "2026-12-04",
       "episode_number": 106
+    },
+    "next_episode": {
+      "air_date": "2026-12-11",
+      "episode_number": 107
     }
   },
   "swallowed-star": {
@@ -429,12 +429,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-11-27",
-      "episode_number": 101
-    },
-    "next_episode": {
       "air_date": "2026-12-04",
       "episode_number": 102
+    },
+    "next_episode": {
+      "air_date": "2026-12-11",
+      "episode_number": 103
     }
   },
   "golden-curse": {
