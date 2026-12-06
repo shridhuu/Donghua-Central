@@ -76,12 +76,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-11-28",
-      "episode_number": 202
-    },
-    "next_episode": {
       "air_date": "2026-12-05",
       "episode_number": 203
+    },
+    "next_episode": {
+      "air_date": "2026-12-12",
+      "episode_number": 204
     }
   },
   "slay-the-gods": {
