@@ -294,12 +294,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-11-30",
-      "episode_number": 252
-    },
-    "next_episode": {
       "air_date": "2026-12-07",
       "episode_number": 253
+    },
+    "next_episode": {
+      "air_date": "2026-12-14",
+      "episode_number": 254
     }
   },
   "above-myriads": {
