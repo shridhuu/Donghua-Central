@@ -401,12 +401,12 @@
       "Drama"
     ],
     "last_episode": {
-      "air_date": "2026-11-30",
-      "episode_number": 20
-    },
-    "next_episode": {
       "air_date": "2026-12-07",
       "episode_number": 21
+    },
+    "next_episode": {
+      "air_date": "2026-12-14",
+      "episode_number": 22
     }
   },
   "the-great-ruler": {
