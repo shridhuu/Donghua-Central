@@ -61,7 +61,7 @@
     "type": "tv",
     "use_tmdb_poster": true,
     "use_tmdb_synopsis": true,
-    "rating": 8.5,
+    "rating": 8.542,
     "vote_count": 95,
     "episodes": 211,
     "seasons": 1,
@@ -198,8 +198,8 @@
     "type": "tv",
     "use_tmdb_poster": true,
     "use_tmdb_synopsis": true,
-    "rating": 8.345,
-    "vote_count": 29,
+    "rating": 8.333,
+    "vote_count": 30,
     "episodes": 54,
     "seasons": 3,
     "status": "Returning Series",
@@ -372,12 +372,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-12-03",
-      "episode_number": 18
-    },
-    "next_episode": {
       "air_date": "2026-12-10",
       "episode_number": 19
+    },
+    "next_episode": {
+      "air_date": "2026-12-17",
+      "episode_number": 20
     }
   },
   "guan": {
@@ -414,8 +414,8 @@
     "type": "tv",
     "use_tmdb_poster": true,
     "use_tmdb_synopsis": true,
-    "rating": 9.3,
-    "vote_count": 10,
+    "rating": 9.273,
+    "vote_count": 11,
     "episodes": 104,
     "seasons": 1,
     "status": "Returning Series",
