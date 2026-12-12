@@ -89,7 +89,7 @@
     "type": "tv",
     "use_tmdb_poster": true,
     "use_tmdb_synopsis": true,
-    "rating": 7.9,
+    "rating": 7.87,
     "vote_count": 23,
     "episodes": 30,
     "seasons": 2,
@@ -265,12 +265,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-12-04",
-      "episode_number": 106
-    },
-    "next_episode": {
       "air_date": "2026-12-11",
       "episode_number": 107
+    },
+    "next_episode": {
+      "air_date": "2026-12-18",
+      "episode_number": 108
     }
   },
   "swallowed-star": {
@@ -429,12 +429,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-12-04",
-      "episode_number": 102
-    },
-    "next_episode": {
       "air_date": "2026-12-11",
       "episode_number": 103
+    },
+    "next_episode": {
+      "air_date": "2026-12-18",
+      "episode_number": 104
     }
   },
   "golden-curse": {
