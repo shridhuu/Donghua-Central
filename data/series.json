@@ -32,7 +32,7 @@
     "type": "tv",
     "use_tmdb_poster": true,
     "use_tmdb_synopsis": true,
-    "rating": 8.3,
+    "rating": 8.298,
     "vote_count": 47,
     "episodes": 200,
     "seasons": 1,
@@ -76,12 +76,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-12-05",
-      "episode_number": 203
-    },
-    "next_episode": {
       "air_date": "2026-12-12",
       "episode_number": 204
+    },
+    "next_episode": {
+      "air_date": "2026-12-19",
+      "episode_number": 205
     }
   },
   "slay-the-gods": {
@@ -131,12 +131,12 @@
       "Drama"
     ],
     "last_episode": {
-      "air_date": "2026-12-05",
-      "episode_number": 51
-    },
-    "next_episode": {
       "air_date": "2026-12-12",
       "episode_number": 52
+    },
+    "next_episode": {
+      "air_date": "2026-12-19",
+      "episode_number": 53
     }
   },
   "blades-guardians": {
@@ -185,12 +185,12 @@
       "Drama"
     ],
     "last_episode": {
-      "air_date": "2026-12-05",
-      "episode_number": 23
-    },
-    "next_episode": {
       "air_date": "2026-12-12",
       "episode_number": 24
+    },
+    "next_episode": {
+      "air_date": "2026-12-19",
+      "episode_number": 25
     }
   },
   "sword-of-coming": {
