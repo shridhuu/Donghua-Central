@@ -294,12 +294,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-12-07",
-      "episode_number": 253
-    },
-    "next_episode": {
       "air_date": "2026-12-14",
       "episode_number": 254
+    },
+    "next_episode": {
+      "air_date": "2026-12-21",
+      "episode_number": 255
     }
   },
   "above-myriads": {
@@ -401,12 +401,12 @@
       "Drama"
     ],
     "last_episode": {
-      "air_date": "2026-12-07",
-      "episode_number": 21
-    },
-    "next_episode": {
       "air_date": "2026-12-14",
       "episode_number": 22
+    },
+    "next_episode": {
+      "air_date": "2026-12-21",
+      "episode_number": 23
     }
   },
   "the-great-ruler": {
