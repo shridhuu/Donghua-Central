@@ -372,12 +372,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-12-10",
-      "episode_number": 19
-    },
-    "next_episode": {
       "air_date": "2026-12-17",
       "episode_number": 20
+    },
+    "next_episode": {
+      "air_date": "2026-12-24",
+      "episode_number": 21
     }
   },
   "guan": {
