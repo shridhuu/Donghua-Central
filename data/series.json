@@ -265,12 +265,12 @@
       "Action & Adventure"
     ],
     "last_episode": {
-      "air_date": "2026-12-11",
-      "episode_number": 107
-    },
-    "next_episode": {
       "air_date": "2026-12-18",
       "episode_number": 108
+    },
+    "next_episode": {
+      "air_date": "2026-12-25",
+      "episode_number": 109
     }
   },
   "swallowed-star": {
